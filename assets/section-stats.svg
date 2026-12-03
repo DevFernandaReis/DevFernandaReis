@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="IV. REGISTROS DO OUTRO LADO — ATIVIDADE NO GITHUB">
+<title>IV. REGISTROS DO OUTRO LADO — ATIVIDADE NO GITHUB</title>
+<defs>
+  <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="fog" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+  <filter id="soft"><feGaussianBlur stdDeviation="1.2"/></filter>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" fill-opacity=".35"/></pattern>
+  <linearGradient id="hair" x1="0" x2="1"><stop offset="0" stop-color="#C8102E" stop-opacity="0"/><stop offset=".5" stop-color="#C8102E"/><stop offset="1" stop-color="#C8102E" stop-opacity="0"/></linearGradient>
+  <linearGradient id="hairR" x1="0" x2="1"><stop offset="0" stop-color="#C8102E"/><stop offset="1" stop-color="#C8102E" stop-opacity="0"/></linearGradient>
+  <linearGradient id="hairC" x1="0" x2="1"><stop offset="0" stop-color="#C8102E"/><stop offset="1" stop-color="#C8102E" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+  .spinA{animation:spin 90s linear infinite}
+  .spinB{animation:spin 60s linear infinite reverse}
+  .spinC{animation:spin 140s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .pulse{animation:pulse 3.2s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:.55;transform:scale(.85)}50%{opacity:1;transform:scale(1.15)}}
+  .blink{animation:blink 1.1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  .flick{animation:flick 6s linear infinite}
+  @keyframes flick{0%,18%,22%,62%,64%,100%{opacity:1}20%,63%{opacity:.25}}
+  .sweep{animation:sweep 6s ease-in-out infinite}
+  @keyframes sweep{0%{transform:translateX(-200px);opacity:0}20%{opacity:1}80%{opacity:1}100%{transform:translateX(900px);opacity:0}}
+</style>
+<g transform="translate(0 0)">
+  
+  <g filter="url(#glow)">
+    <g class="spinA" style="transform-origin:70px 60px">
+      <circle cx="70" cy="60" r="42" fill="none" stroke="#C8102E" stroke-width="2"/>
+      <circle cx="70" cy="60" r="34" fill="none" stroke="#C8102E" stroke-opacity=".55" stroke-width="1"/>
+      <path d="M104 60L92 60M104 61.8L99 61.5M103.8 63.6L98.8 63M103.6 65.3L98.6 64.5M103.3 67.1L98.4 66M102.8 68.8L98 67.5M102.3 70.5L97.6 69M101.7 72.2L97.1 70.4M101.1 73.8L96.5 71.8M100.3 75.4L95.8 73.2M99.4 77L89.1 71M98.5 78.5L94.3 75.8M97.5 80L93.5 77M96.4 81.4L92.5 78.3M95.3 82.8L91.6 79.4M94 84L90.5 80.5M92.8 85.3L89.4 81.6M91.4 86.4L88.3 82.5M90 87.5L87 83.5M88.5 88.5L85.8 84.3M87 89.4L81 79.1M85.4 90.3L83.2 85.8M83.8 91.1L81.8 86.5M82.2 91.7L80.4 87.1M80.5 92.3L79 87.6M78.8 92.8L77.5 88M77.1 93.3L76 88.4M75.3 93.6L74.5 88.6M73.6 93.8L73 88.8M71.8 94L71.5 89M70 94L70 82M68.2 94L68.5 89M66.4 93.8L67 88.8M64.7 93.6L65.5 88.6M62.9 93.3L64 88.4M61.2 92.8L62.5 88M59.5 92.3L61 87.6M57.8 91.7L59.6 87.1M56.2 91.1L58.2 86.5M54.6 90.3L56.8 85.8M53 89.4L59 79.1M51.5 88.5L54.2 84.3M50 87.5L53 83.5M48.6 86.4L51.7 82.5M47.2 85.3L50.6 81.6M46 84L49.5 80.5M44.7 82.8L48.4 79.4M43.6 81.4L47.5 78.3M42.5 80L46.5 77M41.5 78.5L45.7 75.8M40.6 77L50.9 71M39.7 75.4L44.2 73.2M38.9 73.8L43.5 71.8M38.3 72.2L42.9 70.4M37.7 70.5L42.4 69M37.2 68.8L42 67.5M36.7 67.1L41.6 66M36.4 65.3L41.4 64.5M36.2 63.6L41.2 63M36 61.8L41 61.5M36 60L48 60M36 58.2L41 58.5M36.2 56.4L41.2 57M36.4 54.7L41.4 55.5M36.7 52.9L41.6 54M37.2 51.2L42 52.5M37.7 49.5L42.4 51M38.3 47.8L42.9 49.6M38.9 46.2L43.5 48.2M39.7 44.6L44.2 46.8M40.6 43L50.9 49M41.5 41.5L45.7 44.2M42.5 40L46.5 43M43.6 38.6L47.5 41.7M44.7 37.2L48.4 40.6M46 36L49.5 39.5M47.2 34.7L50.6 38.4M48.6 33.6L51.7 37.5M50 32.5L53 36.5M51.5 31.5L54.2 35.7M53 30.6L59 40.9M54.6 29.7L56.8 34.2M56.2 28.9L58.2 33.5M57.8 28.3L59.6 32.9M59.5 27.7L61 32.4M61.2 27.2L62.5 32M62.9 26.7L64 31.6M64.7 26.4L65.5 31.4M66.4 26.2L67 31.2M68.2 26L68.5 31M70 26L70 38M71.8 26L71.5 31M73.6 26.2L73 31.2M75.3 26.4L74.5 31.4M77.1 26.7L76 31.6M78.8 27.2L77.5 32M80.5 27.7L79 32.4M82.2 28.3L80.4 32.9M83.8 28.9L81.8 33.5M85.4 29.7L83.2 34.2M87 30.6L81 40.9M88.5 31.5L85.8 35.7M90 32.5L87 36.5M91.4 33.6L88.3 37.5M92.8 34.7L89.4 38.4M94 36L90.5 39.5M95.3 37.2L91.6 40.6M96.4 38.6L92.5 41.7M97.5 40L93.5 43M98.5 41.5L94.3 44.2M99.4 43L89.1 49M100.3 44.6L95.8 46.8M101.1 46.2L96.5 48.2M101.7 47.8L97.1 49.6M102.3 49.5L97.6 51M102.8 51.2L98 52.5M103.3 52.9L98.4 54M103.6 54.7L98.6 55.5M103.8 56.4L98.8 57M104 58.2L99 58.5" stroke="#C8102E" stroke-opacity="0.6" stroke-width="1"/>
+    </g>
+    <g class="spinB" style="transform-origin:70px 60px">
+      <path transform="rotate(0 70 60) translate(70 27.2)" d="M0 -1.89L0 1.89M1.3 1.9L0 0M-1.3 1.9L1.3 -1.9M-1.3 -1.9L1.3 -1.9" fill="none" stroke="#C8102E" stroke-opacity="0.9" stroke-width="1.3" stroke-linecap="round"/><path transform="rotate(20 70 60) translate(70 27.2)" d="M0 -1.89L0 1.89M-1.3 0L1.3 -1.9M-1.3 -1.9L0 0" fill="none" stroke="#C8102E" stroke-opacity="0.9" stroke-width="1.3" stroke-linecap="round"/><path transform="rotate(40 70 60) translate(70 27.2)" d="M0 -1.89L0 1.89M-1.3 -1.9L0 1.9M0 -1.9L1.3 1.9M0 1.9L-1.3 -1.9" fill="none" stroke="#C8102E" stroke-opacity="0.9" stroke-width="1.3" stroke-linecap="round"/><path transform="rotate(60 70 60) translate(70 27.2)" d="M0 -1.89L0 1.89M0 0L1.3 1.9M-1.3 -1.9L-1.3 1.9M1.3 0L1.3 1.9" fill="none" stroke="#C8102E" stroke-opacity="0.9" stroke-width="1.3" stroke-linecap="round"/><path transform="rotate(80 70 60) translate(70 27.2)" d="M0 -1.89L0 1.89M1.3 -1.9L-1.3 1.9M1.3 1.9L1.3 -1.9M0 1.9L1.3 0" fill="none" stroke="#C8102E" stroke-opacity="0.9" stroke-width="1.3" stroke-linecap="round"/><path transform="rotate(100 70 60) translate(70 27.2)" d="M0 -1.89L0 1.89M0 1.9L0 -1.9M-1.3 0L-1.3 -1.9" fill="none" stroke="#C8102E" stroke-opacity="0.9" stroke-width="1.3" stroke-linecap="round"/><path transform="rotate(120 70 60) translate(70 27.2)" d="M0 -1.89L0 1.89M-1.3 0L1.3 0M0 0L1.3 -1.9" fill="none" stroke="#C8102E" stroke-opacity="0.9" stroke-width="1.3" stroke-linecap="round"/><path transform="rotate(140 70 60) translate(70 27.2)" d="M0 -1.89L0 1.89M-1.3 -1.9L1.3 1.9" fill="none" stroke="#C8102E" stroke-opacity="0.9" stroke-width="1.3" stroke-linecap="round"/><path transform="rotate(160 70 60) translate(70 27.2)" d="M0 -1.89L0 1.89M1.3 0L1.3 1.9M1.3 1.9L-1.3 0M1.3 0L0 -1.9" fill="none" stroke="#C8102E" stroke-opacity="0.9" stroke-width="1.3" stroke-linecap="round"/><path transform="rotate(180 70 60) translate(70 27.2)" d="M0 -1.89L0 1.89M-1.3 -1.9L0 1.9M0 1.9L-1.3 0" fill="none" stroke="#C8102E" stroke-opacity="0.9" stroke-width="1.3" stroke-linecap="round"/><path transform="rotate(200 70 60) translate(70 27.2)" d="M0 -1.89L0 1.89M0 -1.9L1.3 0M1.3 0L-1.3 0" fill="none" stroke="#C8102E" stroke-opacity="0.9" stroke-width="1.3" stroke-linecap="round"/><path transform="rotate(220 70 60) translate(70 27.2)" d="M0 -1.89L0 1.89M1.3 0L0 0M1.3 0L0 -1.9M-1.3 0L1.3 1.9" fill="none" stroke="#C8102E" stroke-opacity="0.9" stroke-width="1.3" stroke-linecap="round"/><path transform="rotate(240 70 60) translate(70 27.2)" d="M0 -1.89L0 1.89M1.3 0L0 -1.9M1.3 -1.9L-1.3 0M-1.3 -1.9L-1.3 0" fill="none" stroke="#C8102E" stroke-opacity="0.9" stroke-width="1.3" stroke-linecap="round"/><path transform="rotate(260 70 60) translate(70 27.2)" d="M0 -1.89L0 1.89M-1.3 -1.9L1.3 0M1.3 0L-1.3 1.9" fill="none" stroke="#C8102E" stroke-opacity="0.9" stroke-width="1.3" stroke-linecap="round"/><path transform="rotate(280 70 60) translate(70 27.2)" d="M0 -1.89L0 1.89M-1.3 1.9L-1.3 0M0 0L0 1.9" fill="none" stroke="#C8102E" stroke-opacity="0.9" stroke-width="1.3" stroke-linecap="round"/><path transform="rotate(300 70 60) translate(70 27.2)" d="M0 -1.89L0 1.89M-1.3 0L-1.3 -1.9M0 -1.9L1.3 0M-1.3 0L0 -1.9" fill="none" stroke="#C8102E" stroke-opacity="0.9" stroke-width="1.3" stroke-linecap="round"/><path transform="rotate(320 70 60) translate(70 27.2)" d="M0 -1.89L0 1.89M1.3 -1.9L-1.3 1.9M-1.3 1.9L0 -1.9" fill="none" stroke="#C8102E" stroke-opacity="0.9" stroke-width="1.3" stroke-linecap="round"/><path transform="rotate(340 70 60) translate(70 27.2)" d="M0 -1.89L0 1.89M0 1.9L-1.3 -1.9M0 -1.9L-1.3 -1.9" fill="none" stroke="#C8102E" stroke-opacity="0.9" stroke-width="1.3" stroke-linecap="round"/>
+      <circle cx="70" cy="60" r="27.7" fill="none" stroke="#C8102E" stroke-opacity=".7" stroke-width="1.2" stroke-dasharray="2 6"/>
+    </g>
+    <g class="spinC" style="transform-origin:70px 60px">
+      <polygon points="70,34 92.6,73 47.4,73" fill="none" stroke="#C8102E" stroke-width="1.6"/>
+      <polygon points="70,86 47.4,47 92.6,47" fill="none" stroke="#C8102E" stroke-opacity=".6" stroke-width="1.2"/>
+      <circle cx="70" cy="60" r="13" fill="none" stroke="#C8102E" stroke-width="1.4"/>
+      <circle cx="70" cy="34" r="1.5" fill="#050405" stroke="#C8102E" stroke-width="1.2"/><circle cx="92.6" cy="47" r="1.5" fill="#050405" stroke="#C8102E" stroke-width="1.2"/><circle cx="92.6" cy="73" r="1.5" fill="#050405" stroke="#C8102E" stroke-width="1.2"/><circle cx="70" cy="86" r="1.5" fill="#050405" stroke="#C8102E" stroke-width="1.2"/><circle cx="47.4" cy="73" r="1.5" fill="#050405" stroke="#C8102E" stroke-width="1.2"/><circle cx="47.4" cy="47" r="1.5" fill="#050405" stroke="#C8102E" stroke-width="1.2"/>
+    </g>
+    <circle class="pulse" cx="70" cy="60" r="5" fill="#C8102E" style="transform-origin:70px 60px"/>
+    <path d="M70 47L70 73M58.7 66.3L81.3 66.3" stroke="#C8102E" stroke-width="1.2" stroke-opacity=".8"/>
+  </g>
+  <text x="70" y="66" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="16" fill="#ECE4D6">IV</text>
+</g>
+<text x="140" y="58" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" letter-spacing="5" fill="#ECE4D6">REGISTROS DO OUTRO LADO</text>
+<text x="142" y="86" font-family="'Courier New', Courier, monospace" font-size="13" letter-spacing="3" fill="#8C8279">ATIVIDADE NO GITHUB</text>
+<rect x="140" y="100" width="1020" height="1.2" fill="url(#hairC)"/>
+<rect class="sweep" x="140" y="99" width="120" height="3" fill="#C8102E" filter="url(#glow)"/>
+</svg>
